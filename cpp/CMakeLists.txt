@@ -24,7 +24,7 @@ option(JNA_MEMORY_MONITOR
 
 if(NOT DEFINED CMAKE_CXX_FLAGS OR CMAKE_CXX_FLAGS STREQUAL "")
     set(CMAKE_CXX_FLAGS
-        "-Wall -Wextra -Wshadow -pedantic -Wno-long-long -Wuninitialized -Wno-unused-function -O3")
+        "-Wall -Wextra -Wshadow -pedantic -Wno-long-long -Wuninitialized -Wno-unused-function")
 endif()
 # install prefix - default to a local install 
 if(CMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT)
