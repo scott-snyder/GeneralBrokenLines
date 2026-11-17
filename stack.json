@@ -1,12 +1,11 @@
 {
   "version": 5,
-  "prev": "f63780b22489b4e42cd474a953ae4d26ee55509c",
-  "head": "521d0ae8459d51717f3d37e79b4d859234c6b953",
+  "prev": "7d27c49e2dfa127755f2c9eeaee566aa08e66180",
+  "head": "46c00c17fb17b575f9fe19c938a5f8eb402fe96d",
   "applied": [
     "cmakeopt",
     "clang",
-    "gitignore",
-    "refresh-temp"
+    "gitignore"
   ],
   "unapplied": [],
   "hidden": [],
@@ -18,10 +17,7 @@
       "oid": "4381c8e2f0a522d5f33e237ef481cc17e184d325"
     },
     "gitignore": {
-      "oid": "1c8b1d07ef89649c150aaf1899f68ac518bef978"
-    },
-    "refresh-temp": {
-      "oid": "521d0ae8459d51717f3d37e79b4d859234c6b953"
+      "oid": "46c00c17fb17b575f9fe19c938a5f8eb402fe96d"
     }
   }
 }
