@@ -1,10 +1,11 @@
 {
   "version": 5,
-  "prev": "e5069426c4cb8556dd2f7525fe41d745096376b5",
-  "head": "bcccd18cc49246d57e6a74792499a3ddd46e2cae",
-  "applied": [],
+  "prev": "42abc90b324b89c66438cd8fdc8495511278814c",
+  "head": "d4e115d61f98b90bcea36a7e3a69798bdd34988d",
+  "applied": [
+    "cmakeopt"
+  ],
   "unapplied": [
-    "cmakeopt",
     "clang"
   ],
   "hidden": [],
@@ -13,7 +14,7 @@
       "oid": "da4168bf68bc313e1fdbeb951c5c6222df2b103b"
     },
     "cmakeopt": {
-      "oid": "cd91deaeb0febf378c370f61e3406537ac061de8"
+      "oid": "d4e115d61f98b90bcea36a7e3a69798bdd34988d"
     }
   }
 }
