@@ -1,17 +1,16 @@
 {
   "version": 5,
-  "prev": "e2cabc356e7da18a091e4ecf40e98844c3a7201f",
-  "head": "4381c8e2f0a522d5f33e237ef481cc17e184d325",
+  "prev": "c5804671e785c1e98eaffdbcbbf95e530cb6d42c",
+  "head": "10bdd6dfa6145c86745d7070b0081350a8ad0759",
   "applied": [
-    "cmakeopt"
-  ],
-  "unapplied": [
+    "cmakeopt",
     "clang"
   ],
+  "unapplied": [],
   "hidden": [],
   "patches": {
     "clang": {
-      "oid": "da4168bf68bc313e1fdbeb951c5c6222df2b103b"
+      "oid": "10bdd6dfa6145c86745d7070b0081350a8ad0759"
     },
     "cmakeopt": {
       "oid": "4381c8e2f0a522d5f33e237ef481cc17e184d325"
