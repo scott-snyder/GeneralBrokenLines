@@ -1,23 +1,23 @@
 {
   "version": 5,
-  "prev": "eb6071795ec71edc318effec8e90ea05d85be5ff",
-  "head": "33dcdb0304e5c2a6541862d6ae8a5ee3ed6a387c",
-  "applied": [],
-  "unapplied": [
+  "prev": "0e66626785c12380c4cc5f2a4ef24680f5dab097",
+  "head": "ed4419fb07e494b7145dbd1c86cf71986efb4ed1",
+  "applied": [
     "cmakeopt",
     "clang",
     "gitignore"
   ],
+  "unapplied": [],
   "hidden": [],
   "patches": {
     "cmakeopt": {
-      "oid": "4381c8e2f0a522d5f33e237ef481cc17e184d325"
+      "oid": "740702f468b1d6ae41e872555b91946a49ef9bd7"
     },
     "clang": {
-      "oid": "10bdd6dfa6145c86745d7070b0081350a8ad0759"
+      "oid": "c8a7e23d0453f1faec115bc473b1ded42d9658a2"
     },
     "gitignore": {
-      "oid": "46c00c17fb17b575f9fe19c938a5f8eb402fe96d"
+      "oid": "ed4419fb07e494b7145dbd1c86cf71986efb4ed1"
     }
   }
 }
